@@ -255,6 +255,3 @@ psycopg2-binary
 
 ---
 
-## License
-
-This project is licensed under the **MIT License**.
